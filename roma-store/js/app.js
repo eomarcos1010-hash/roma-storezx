@@ -241,7 +241,7 @@
   function applyFallback(img) {
     if (!img || img.dataset.fallbackApplied) return;
     img.dataset.fallbackApplied = '1';
-    img.src = img.dataset.fallback || 'assets/images/fallback.webp?v=20261224111453';
+    img.src = img.dataset.fallback || 'assets/images/fallback.webp?v=20261224112506';
   }
 
   document.querySelectorAll('img').forEach(function (img) {
@@ -306,6 +306,40 @@
     });
   }
 
+  // ---------- Mini painel de Suporte (topo) ----------
+  var supportBtn = document.getElementById('supportToggle');
+  var supportPanel = document.getElementById('supportPanel');
+
+  function setSupportOpen(open) {
+    if (!supportBtn || !supportPanel) return;
+    supportBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    supportPanel.hidden = !open;
+  }
+
+  if (supportBtn && supportPanel) {
+    supportBtn.addEventListener('click', function (event) {
+      event.stopPropagation();
+      setSupportOpen(supportPanel.hidden);
+    });
+
+    document.addEventListener('click', function (event) {
+      if (!supportPanel.hidden && !event.target.closest('.support-menu')) {
+        setSupportOpen(false);
+      }
+    });
+
+    supportPanel.addEventListener('click', function (event) {
+      if (event.target.closest('a')) setSupportOpen(false);
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && !supportPanel.hidden) {
+        setSupportOpen(false);
+        supportBtn.focus();
+      }
+    });
+  }
+
   // ---------- Painel de detalhes do produto ----------
   var detail = document.getElementById('productDetail');
   var detailClose = document.getElementById('detailClose');
@@ -354,7 +388,7 @@
   function setDetailImage(src, alt) {
     if (!detailMainImage) return;
     detailMainImage.dataset.fallbackApplied = '';
-    detailMainImage.dataset.fallback = 'assets/images/fallback.webp?v=20261224111453';
+    detailMainImage.dataset.fallback = 'assets/images/fallback.webp?v=20261224112506';
     detailMainImage.src = src;
     detailMainImage.alt = alt || '';
   }
@@ -440,7 +474,7 @@
         img.alt = '';
         img.loading = 'lazy';
         img.decoding = 'async';
-        img.dataset.fallback = 'assets/images/fallback.webp?v=20261224111453';
+        img.dataset.fallback = 'assets/images/fallback.webp?v=20261224112506';
         img.addEventListener('error', function () { applyFallback(img); });
         btn.appendChild(img);
 
@@ -458,7 +492,7 @@
     if (gallery.length) {
       setDetailImage(gallery[0], title);
     } else {
-      setDetailImage('assets/images/fallback.webp?v=20261224111453', title);
+      setDetailImage('assets/images/fallback.webp?v=20261224112506', title);
     }
 
     // Textos específicos de Otimização Manual (atendimento remoto via AnyDesk + WhatsApp).

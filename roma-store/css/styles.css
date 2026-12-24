@@ -181,16 +181,96 @@ a { color: inherit; }
   transition: color .2s, background .2s, border-color .2s, box-shadow .2s;
 }
 .nav-links a:hover { color: #fff; background: rgba(139, 92, 246, .20); }
-.nav-links .nav-discord {
-  color: #f0eaff;
+/* Menu de Suporte (cabeça de fone + mini painel) */
+.support-menu { position: relative; }
+.nav-links .nav-support {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 16px;
+  border-radius: 999px;
   border: 1px solid rgba(196, 181, 253, .55);
   background: linear-gradient(135deg, rgba(139, 92, 246, .32), rgba(79, 70, 229, .30));
   box-shadow: 0 6px 18px rgba(91, 33, 182, .24), inset 0 1px rgba(255, 255, 255, .14);
+  color: #f0eaff;
+  font: 700 13px var(--font-body);
+  line-height: 1.2;
+  cursor: pointer;
+  transition: color .2s, background .2s, border-color .2s, box-shadow .2s;
 }
-.nav-links .nav-discord:hover {
+.nav-support svg { width: 16px; height: 16px; flex: none; display: block; }
+.nav-links .nav-support:hover,
+.nav-links .nav-support[aria-expanded="true"] {
   border-color: rgba(228, 216, 255, .95);
   background: linear-gradient(135deg, rgba(167, 139, 250, .48), rgba(99, 102, 241, .42));
   box-shadow: 0 6px 22px rgba(139, 92, 246, .38), inset 0 1px rgba(255, 255, 255, .2);
+}
+.nav-support:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+
+.support-panel {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 40;
+  width: 228px;
+  max-width: calc(100vw - 28px);
+  padding: 8px;
+  display: grid;
+  gap: 6px;
+  border-radius: 16px;
+  border: 1px solid rgba(196, 181, 253, .45);
+  background: linear-gradient(160deg, rgba(25, 15, 50, .98), rgba(10, 6, 22, .98));
+  box-shadow: 0 20px 52px rgba(0, 0, 0, .58), 0 0 30px rgba(139, 92, 246, .20), inset 0 1px rgba(255, 255, 255, .10);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+.support-panel[hidden] { display: none; }
+.support-link {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 10px;
+  border-radius: 11px;
+  border: 1px solid transparent;
+  color: #f4efff;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background .18s, border-color .18s;
+}
+.support-link:hover,
+.support-link:focus-visible {
+  background: rgba(139, 92, 246, .18);
+  border-color: rgba(196, 181, 253, .28);
+}
+.support-link:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.support-icon {
+  width: 32px;
+  height: 32px;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  border-radius: 9px;
+  border: 1px solid rgba(255, 255, 255, .12);
+  background: rgba(255, 255, 255, .05);
+}
+.support-icon svg { width: 18px; height: 18px; display: block; }
+.support-discord .support-icon {
+  color: #cfc4ff;
+  border-color: rgba(139, 146, 255, .40);
+  background: linear-gradient(145deg, rgba(88, 101, 242, .48), rgba(88, 101, 242, .18));
+}
+.support-whatsapp .support-icon {
+  color: #75f0a5;
+  border-color: rgba(74, 222, 128, .34);
+  background: linear-gradient(145deg, rgba(37, 211, 102, .30), rgba(18, 140, 126, .16));
+}
+@keyframes supportIn {
+  from { opacity: 0; transform: translateY(-5px) scale(.98); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .support-panel:not([hidden]) { animation: supportIn .16s ease-out; }
 }
 .nav-links a:focus-visible,
 .brand:focus-visible,
@@ -1076,7 +1156,8 @@ footer::before {
   .nav { height: 62px; }
   .brand { font-size: 15px; gap: 9px; }
   .brand img { width: 36px; height: 36px; border-radius: 10px; }
-  .nav-links a { padding: 8px 13px; font-size: 12px; }
+  .nav-links a, .nav-links .nav-support { padding: 8px 13px; font-size: 12px; }
+  .nav-support svg { width: 15px; height: 15px; }
   .hero-wrap { padding-top: 12px; }
   .hero {
     /* Banner adaptável: largura toda, base arredondada e logo sempre visível por inteiro */
@@ -1181,7 +1262,8 @@ footer::before {
 @media (max-width: 360px) {
   .brand { font-size: 14px; gap: 8px; }
   .brand img { width: 34px; height: 34px; }
-  .nav-links a { padding: 7px 11px; font-size: 11.5px; }
+  .nav-links a, .nav-links .nav-support { padding: 7px 11px; font-size: 11.5px; gap: 5px; }
+  .nav-support svg { width: 14px; height: 14px; }
   .grid { gap: 8px; }
   .pay-icons { gap: 3px; }
   .product { padding: 7px; border-radius: 14px; }
