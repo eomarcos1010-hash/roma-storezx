@@ -16,10 +16,10 @@
     'script-de-otimizacao':     { preco: 'R$ 12,90', precoAntigo: 'R$ 24,90', desconto: '40% OFF' },
     'vyron':                    { preco: 'R$ 14,90', precoAntigo: 'R$ 34,90', desconto: '29% OFF' },
     'axeus':                    { preco: 'R$ 24,90', precoAntigo: 'R$ 34,90', desconto: '29% OFF' },
-    'otimizacao-basica':        { preco: 'R$ 19,90', precoAntigo: 'R$ 29,90', desconto: '33% OFF' },
-    'otimizacao-avancada':      { preco: 'R$ 29,90', precoAntigo: 'R$ 44,90', desconto: '33% OFF' },
-    'otimizacao-extrema':       { preco: 'R$ 39,90', precoAntigo: 'R$ 59,90', desconto: '33% OFF' },
-    'otimizacao-roma-max':      { preco: 'R$ 59,90', precoAntigo: 'R$ 89,90', desconto: '33% OFF' },
+    'otimizacao-basica':        { preco: 'R$ 24,90', precoAntigo: 'R$ 29,90', desconto: '33% OFF' },
+    'otimizacao-avancada':      { preco: 'R$ 34,90', precoAntigo: 'R$ 44,90', desconto: '33% OFF' },
+    'otimizacao-extrema':       { preco: 'R$ 54,90', precoAntigo: 'R$ 59,90', desconto: '33% OFF' },
+    'otimizacao-roma-max':      { preco: 'R$ 74,90', precoAntigo: 'R$ 89,90', desconto: '33% OFF' },
     'windows-10-glass':         { preco: '', precoAntigo: '', desconto: '' },
     'windows-10-otm':           { preco: '', precoAntigo: '', desconto: '' },
     'windows-11-otm':           { preco: '', precoAntigo: '', desconto: '' }
@@ -241,7 +241,7 @@
   function applyFallback(img) {
     if (!img || img.dataset.fallbackApplied) return;
     img.dataset.fallbackApplied = '1';
-    img.src = img.dataset.fallback || 'assets/images/fallback.webp?v=20261223235544';
+    img.src = img.dataset.fallback || 'assets/images/fallback.webp?v=20261223235926';
   }
 
   document.querySelectorAll('img').forEach(function (img) {
@@ -354,7 +354,7 @@
   function setDetailImage(src, alt) {
     if (!detailMainImage) return;
     detailMainImage.dataset.fallbackApplied = '';
-    detailMainImage.dataset.fallback = 'assets/images/fallback.webp?v=20261223235544';
+    detailMainImage.dataset.fallback = 'assets/images/fallback.webp?v=20261223235926';
     detailMainImage.src = src;
     detailMainImage.alt = alt || '';
   }
@@ -440,7 +440,7 @@
         img.alt = '';
         img.loading = 'lazy';
         img.decoding = 'async';
-        img.dataset.fallback = 'assets/images/fallback.webp?v=20261223235544';
+        img.dataset.fallback = 'assets/images/fallback.webp?v=20261223235926';
         img.addEventListener('error', function () { applyFallback(img); });
         btn.appendChild(img);
 
@@ -458,7 +458,7 @@
     if (gallery.length) {
       setDetailImage(gallery[0], title);
     } else {
-      setDetailImage('assets/images/fallback.webp?v=20261223235544', title);
+      setDetailImage('assets/images/fallback.webp?v=20261223235926', title);
     }
 
     // Textos específicos de Otimização Manual (atendimento remoto via AnyDesk + WhatsApp).
