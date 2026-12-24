@@ -574,6 +574,7 @@ main { flex: 1; position: relative; z-index: 1; }
 }
 
 /* Azul mais vibrante (Discord) */
+.product.is-discord .current-price { font-size: clamp(13px, 2.2vw, 17px); white-space: nowrap; }
 .product.is-discord .buy {
   background: linear-gradient(135deg, #4da8ff 0%, #2f7bff 45%, #4b4dff 100%);
   box-shadow: 0 10px 26px rgba(47, 123, 255, .55), 0 0 22px rgba(77, 168, 255, .36), inset 0 1px rgba(255, 255, 255, .34), inset 0 -1px rgba(30, 27, 75, .45);

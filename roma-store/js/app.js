@@ -241,7 +241,7 @@
   function applyFallback(img) {
     if (!img || img.dataset.fallbackApplied) return;
     img.dataset.fallbackApplied = '1';
-    img.src = img.dataset.fallback || 'assets/images/fallback.webp?v=20261223231646';
+    img.src = img.dataset.fallback || 'assets/images/fallback.webp?v=20261223235544';
   }
 
   document.querySelectorAll('img').forEach(function (img) {
@@ -354,7 +354,7 @@
   function setDetailImage(src, alt) {
     if (!detailMainImage) return;
     detailMainImage.dataset.fallbackApplied = '';
-    detailMainImage.dataset.fallback = 'assets/images/fallback.webp?v=20261223231646';
+    detailMainImage.dataset.fallback = 'assets/images/fallback.webp?v=20261223235544';
     detailMainImage.src = src;
     detailMainImage.alt = alt || '';
   }
@@ -440,7 +440,7 @@
         img.alt = '';
         img.loading = 'lazy';
         img.decoding = 'async';
-        img.dataset.fallback = 'assets/images/fallback.webp?v=20261223231646';
+        img.dataset.fallback = 'assets/images/fallback.webp?v=20261223235544';
         img.addEventListener('error', function () { applyFallback(img); });
         btn.appendChild(img);
 
@@ -458,7 +458,7 @@
     if (gallery.length) {
       setDetailImage(gallery[0], title);
     } else {
-      setDetailImage('assets/images/fallback.webp?v=20261223231646', title);
+      setDetailImage('assets/images/fallback.webp?v=20261223235544', title);
     }
 
     // Textos específicos de Otimização Manual (atendimento remoto via AnyDesk + WhatsApp).
