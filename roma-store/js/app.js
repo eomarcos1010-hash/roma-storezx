@@ -127,7 +127,7 @@
       ]
     },
     'otimizacao-basica': {
-      descricao: '🚀 Dê o primeiro passo para melhorar o desempenho do seu PC!\n\nA Otimização Básica é ideal para quem deseja deixar o Windows mais leve, organizado e responsivo, removendo arquivos desnecessários e ajustando configurações do sistema.\n\n📥 Requisito: é necessário ter o AnyDesk baixado e instalado no computador para o atendimento remoto.\n\nIdeal para: quem busca uma melhoria inicial no desempenho, mais organização e uma experiência mais fluida no Windows.',
+      descricao: '🚀 Dê o primeiro passo para melhorar o desempenho do seu PC!\n\nA Otimização Básica é ideal para quem deseja deixar o Windows mais leve, organizado e responsivo, removendo arquivos desnecessários e ajustando configurações do sistema.\n\n📥 Requisito: é necessário ter o RustDesk baixado e instalado no computador para o atendimento remoto.\n\nIdeal para: quem busca uma melhoria inicial no desempenho, mais organização e uma experiência mais fluida no Windows.',
       itens: [
         '⚡ Ajustes básicos de desempenho do Windows.',
         '🚀 Redução de programas desnecessários na inicialização.',
@@ -138,7 +138,7 @@
       ]
     },
     'otimizacao-avancada': {
-      descricao: '⚡ Vá além do básico e extraia mais desempenho do seu PC!\n\nA Otimização Avançada é indicada para quem busca um nível superior de ajustes no Windows, com configurações mais profundas para melhorar o computador e deixar com seu desempenho máximo.\n\n📥 Requisito: é necessário ter o AnyDesk baixado e instalado no computador para o atendimento remoto.\n\nIdeal para: usuários que desejam ir além dos ajustes convencionais e buscar um Windows mais otimizado e eficiente para jogos.',
+      descricao: '⚡ Vá além do básico e extraia mais desempenho do seu PC!\n\nA Otimização Avançada é indicada para quem busca um nível superior de ajustes no Windows, com configurações mais profundas para melhorar o computador e deixar com seu desempenho máximo.\n\n📥 Requisito: é necessário ter o RustDesk baixado e instalado no computador para o atendimento remoto.\n\nIdeal para: usuários que desejam ir além dos ajustes convencionais e buscar um Windows mais otimizado e eficiente para jogos.',
       itens: [
         '🚀 Tudo da Básica + otimização avançada de serviços do Windows.',
         '⚡ Ajustes de desempenho e responsividade.',
@@ -152,7 +152,7 @@
       ]
     },
     'otimizacao-extrema': {
-      descricao: '👑 O nível máximo de otimização para quem exige mais do seu PC!\n\nA Otimização Extrema é voltada para usuários que desejam explorar ajustes ainda mais profundos do Windows, indo além das configurações convencionais para buscar o máximo aproveitamento possível do hardware.\n\n📥 Requisito: é necessário ter o AnyDesk baixado e instalado no computador para o atendimento remoto.\n\nIdeal para: quem busca extrair o máximo potencial do computador, com ajustes mais agressivos e personalizados.',
+      descricao: '👑 O nível máximo de otimização para quem exige mais do seu PC!\n\nA Otimização Extrema é voltada para usuários que desejam explorar ajustes ainda mais profundos do Windows, indo além das configurações convencionais para buscar o máximo aproveitamento possível do hardware.\n\n📥 Requisito: é necessário ter o RustDesk baixado e instalado no computador para o atendimento remoto.\n\nIdeal para: quem busca extrair o máximo potencial do computador, com ajustes mais agressivos e personalizados.',
       itens: [
         '⚡ Ajustes avançados e profundos do Windows.',
         '🚀 Otimização intensiva de serviços e processos.',
@@ -167,7 +167,7 @@
       ]
     },
     'otimizacao-roma-max': {
-      descricao: '💜 A experiência definitiva em otimização de computadores!\n\nA Roma Max é um serviço premium de otimização, desenvolvido para quem deseja ir além dos ajustes tradicionais e aproveitar ao máximo o potencial do seu hardware.\n\nCom uma abordagem mais completa e personalizada, reúne ajustes avançados, análise do sistema e configurações específicas para buscar o melhor equilíbrio entre desempenho, estabilidade e eficiência.\n\n📥 Requisito: é necessário ter o AnyDesk baixado e instalado no computador para o atendimento remoto.\n\nIdeal para: quem procura uma experiência premium, com atenção especial aos detalhes e otimizações personalizadas para o próprio computador.\n\n🔥 ROMA MAX — NÃO É APENAS OTIMIZAR. É ELEVAR O NÍVEL DO SEU PC!',
+      descricao: '💜 A experiência definitiva em otimização de computadores!\n\nA Roma Max é um serviço premium de otimização, desenvolvido para quem deseja ir além dos ajustes tradicionais e aproveitar ao máximo o potencial do seu hardware.\n\nCom uma abordagem mais completa e personalizada, reúne ajustes avançados, análise do sistema e configurações específicas para buscar o melhor equilíbrio entre desempenho, estabilidade e eficiência.\n\n📥 Requisito: é necessário ter o RustDesk baixado e instalado no computador para o atendimento remoto.\n\nIdeal para: quem procura uma experiência premium, com atenção especial aos detalhes e otimizações personalizadas para o próprio computador.\n\n🔥 ROMA MAX — NÃO É APENAS OTIMIZAR. É ELEVAR O NÍVEL DO SEU PC!',
       itens: [
         '👑 Análise completa do computador.',
         '⚡ Otimizações avançadas e personalizadas.',
@@ -241,7 +241,7 @@
   function applyFallback(img) {
     if (!img || img.dataset.fallbackApplied) return;
     img.dataset.fallbackApplied = '1';
-    img.src = img.dataset.fallback || 'assets/images/fallback.webp?v=20261224112506';
+    img.src = img.dataset.fallback || 'assets/images/fallback.webp?v=20261229175912';
   }
 
   document.querySelectorAll('img').forEach(function (img) {
@@ -388,7 +388,7 @@
   function setDetailImage(src, alt) {
     if (!detailMainImage) return;
     detailMainImage.dataset.fallbackApplied = '';
-    detailMainImage.dataset.fallback = 'assets/images/fallback.webp?v=20261224112506';
+    detailMainImage.dataset.fallback = 'assets/images/fallback.webp?v=20261229175912';
     detailMainImage.src = src;
     detailMainImage.alt = alt || '';
   }
@@ -474,7 +474,7 @@
         img.alt = '';
         img.loading = 'lazy';
         img.decoding = 'async';
-        img.dataset.fallback = 'assets/images/fallback.webp?v=20261224112506';
+        img.dataset.fallback = 'assets/images/fallback.webp?v=20261229175912';
         img.addEventListener('error', function () { applyFallback(img); });
         btn.appendChild(img);
 
@@ -492,20 +492,20 @@
     if (gallery.length) {
       setDetailImage(gallery[0], title);
     } else {
-      setDetailImage('assets/images/fallback.webp?v=20261224112506', title);
+      setDetailImage('assets/images/fallback.webp?v=20261229175912', title);
     }
 
-    // Textos específicos de Otimização Manual (atendimento remoto via AnyDesk + WhatsApp).
+    // Textos específicos de Otimização Manual (atendimento remoto via RustDesk + WhatsApp).
     var isManual = data.category === 'otimizacao-manual';
     if (detailChipAutoText) {
-      detailChipAutoText.textContent = isManual ? 'Atendimento via AnyDesk' : 'Entrega automática';
+      detailChipAutoText.textContent = isManual ? 'Atendimento via RustDesk' : 'Entrega automática';
     }
     if (sideAutoTitle) {
       sideAutoTitle.textContent = isManual ? 'Atendimento remoto' : 'Entrega imediata';
     }
     if (sideAutoText) {
       sideAutoText.textContent = isManual
-        ? 'O serviço é feito remotamente via AnyDesk, com dia e horário combinados pelo WhatsApp.'
+        ? 'O serviço é feito remotamente via RustDesk, com dia e horário combinados pelo WhatsApp.'
         : 'Receba seu produto imediatamente após o pagamento.';
     }
     if (detailSecureText) {
